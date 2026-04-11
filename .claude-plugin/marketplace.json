@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "teamunasuke",
+  "description": "nikuzuki's private Claude Code plugins",
+  "owner": {
+    "name": "nikuzuki"
+  },
+  "plugins": [
+    {
+      "name": "recap",
+      "description": "Claude Codeの会話コンテキストを要約し、「前回までのあらすじ」を表示するスキル",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

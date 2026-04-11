@@ -31,17 +31,21 @@ Claude Code上で以下のコマンドを実行するだけ：
 
 ## インストール
 
-```bash
-git clone https://github.com/TeamUnasuke/recap.git
-cd recap
-bash install.sh
+Claude Codeのチャット上で以下を実行するだけ：
+
+```
+/plugin marketplace add TeamUnasuke/recap
+/plugin install recap@teamunasuke
 ```
 
-これだけで `~/.claude/commands/recap.md` にシンボリックリンクが作成されます。
-以降は `git pull` するだけで自動的に最新版が反映されます。
+## アップデート
+
+```
+/plugin update recap
+```
 
 ## アンインストール
 
-```bash
-rm ~/.claude/commands/recap.md
+```
+/plugin uninstall recap
 ```
