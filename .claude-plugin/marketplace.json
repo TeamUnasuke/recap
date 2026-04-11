@@ -9,7 +9,10 @@
     {
       "name": "recap",
       "description": "Claude Codeの会話コンテキストを要約し、「前回までのあらすじ」を表示するスキル",
-      "source": "./",
+      "source": {
+        "source": "github",
+        "repo": "TeamUnasuke/recap"
+      },
       "category": "productivity"
     }
   ]
